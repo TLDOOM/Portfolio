@@ -12,6 +12,7 @@ const config = {
 			precompress: false,
 			strict: true
 		}),
+		trailingSlash: 'Always',
 		paths: {
 			
 		},
