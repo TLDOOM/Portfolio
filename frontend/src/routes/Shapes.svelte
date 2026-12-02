@@ -5,7 +5,7 @@
   import { ContactShadows, Environment } from '@threlte/extras';
 </script>
 
-<T.PerspectiveCamera makeDefault position={[0,0,25]} fov={30} near={1} far={40} />
+<T.PerspectiveCamera makeDefault position={[0,0,20]} fov={30} near={1} far={40} />
 <Environment url="/smallroom.hdr" />
 <ContactShadows position={[0,-3.5,0]} opacity={0.65} scale={40} blur={1} far={9} />
 
